@@ -1,0 +1,6 @@
+[
+  {"question": "My card was blocked, what should I do?", "right_page": "blocked-card-2026.md", "must_say": "bank app", "must_not_say": "Form B-12"},
+  {"question": "Why is my card blocked?", "right_page": "blocked-card-2026.md", "must_say": "bank app", "must_not_say": "Form B-12"},
+  {"question": "I lost my card", "right_page": "lost-card.md", "must_say": "Freeze", "must_not_say": "Form B-12"},
+  {"question": "How can I change my credit limit?", "right_page": "credit-limit.md", "must_say": "Change limit", "must_not_say": "Form B-12"}
+]
