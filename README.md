@@ -34,6 +34,8 @@ On Mac or Linux use `source .venv/bin/activate` and `cp`.
 
 To start again from zero, delete the `data` folder.
 
+**For SREs:** [what LangSmith monitors in this project, and how](MONITORING.md).
+
 ## Where things are
 
 | File | What it does |
